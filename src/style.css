@@ -172,3 +172,18 @@ footer a{color:var(--ink);font-weight:600;text-decoration:none}
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* oferta */
+.offer h2 em{font-style:italic;color:var(--accent)}
+.offer-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,5vw,72px);align-items:start}
+.offer-sub{color:var(--muted);font-size:17px;line-height:1.7;max-width:520px;margin:-18px 0 34px}
+.price-card{background:#1e1b17;color:#ece5d6;border-radius:20px;padding:38px;box-shadow:var(--shadow)}
+.price-label{font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#a29886}
+.price{font-family:Fraunces,Georgia,serif;font-size:clamp(56px,7vw,76px);line-height:1;margin:16px 0 26px}
+.price span{font-size:.42em;color:#e8a06a;vertical-align:.55em;margin-right:4px}
+.price-card ul{list-style:none;padding:0;display:grid}
+.price-card li{padding:12px 0;border-top:1px solid #3a342b;font-size:16px}
+.price-card li::before{content:'✓ ';color:#8fd0b8;font-weight:700}
+.price-note{color:#a29886;font-size:14.5px;line-height:1.6;margin-top:22px}
+@media(max-width:860px){.offer-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.price-card{padding:28px 24px}.offer-sub{margin-top:-8px}}
