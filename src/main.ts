@@ -87,7 +87,9 @@ document.querySelectorAll<HTMLElement>('.decode').forEach((el) => {
   obs.observe(el);
 });
 
-// magnetic buttons + editor tilt
+// magnetic buttons + editor tilt (somente com mouse)
+const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+if (finePointer) {
 document.querySelectorAll<HTMLElement>('.magnetic').forEach((el) => {
   el.addEventListener('mousemove', (e) => {
     const r = el.getBoundingClientRect();
@@ -103,3 +105,4 @@ editor.addEventListener('mousemove', (e) => {
   editor.style.transform = `perspective(1200px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg)`;
 });
 editor.addEventListener('mouseleave', () => (editor.style.transform = ''));
+}
