@@ -1,6 +1,6 @@
-# Bio Corazon
+# Corazon Web
 
-Página de link da bio da Corazon Mídia & Web (@geovane.devops), em Vite + TypeScript.
+Site oficial da Corazon Mídia & Web (@geovane.devops) — Vite + TypeScript, tema claro, identidade de desenvolvimento.
 
 ## Desenvolvimento
 
